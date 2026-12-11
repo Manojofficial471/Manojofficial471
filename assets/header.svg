@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Manoj, Flutter developer. A code editor changes one colour and the phone beside it updates with hot reload.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071423"/><stop offset="1" stop-color="#03365F"/>
+    </linearGradient>
+    <clipPath id="screen"><rect x="972" y="42" width="156" height="316" rx="22"/></clipPath>
+  </defs>
+  <style>
+    .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:16px;fill:#D6E4F0}
+    .kw{fill:#7FD4FF}.ty{fill:#8CE0C2}.st{fill:#FFD28A}.mu{fill:#6F8AA3}
+    .a,.b,.c{animation:9s infinite step-end}
+    .a{animation-name:a}.b{animation-name:b}.c{animation-name:c}
+    @keyframes a{0%{opacity:1}33.33%{opacity:0}}
+    @keyframes b{0%{opacity:0}33.33%{opacity:1}66.66%{opacity:0}}
+    @keyframes c{0%{opacity:0}66.66%{opacity:1}}
+    .accent{fill:#13B9FD;animation:tint 9s infinite}
+    @keyframes tint{0%,36%{fill:#13B9FD}39%,69%{fill:#2BD9A0}72%,97%{fill:#FF9F5A}100%{fill:#13B9FD}}
+    .line{animation:flash 3s infinite,tint 9s infinite}
+    @keyframes flash{0%{opacity:.34}30%,100%{opacity:.08}}
+    .toast{animation:toast 3s infinite;transform-box:fill-box;transform-origin:center}
+    @keyframes toast{0%,6%{opacity:0;transform:translateY(8px)}14%,60%{opacity:1;transform:none}72%,100%{opacity:0;transform:none}}
+    .t1,.t2,.t3{animation:pop 3s infinite cubic-bezier(.2,.8,.2,1)}
+    .t2{animation-delay:.08s}.t3{animation-delay:.16s}
+    @keyframes pop{0%,4%{opacity:.25;transform:translateY(10px)}20%,100%{opacity:1;transform:none}}
+    @media (prefers-reduced-motion:reduce){.a,.b,.c,.accent,.line,.toast,.t1,.t2,.t3{animation:none}.b,.c{opacity:0}}
+  </style>
+
+  <rect width="1200" height="400" rx="20" fill="url(#bg)"/>
+
+  <g class="sans">
+    <text x="64" y="166" font-size="78" font-weight="800" letter-spacing="-2.5" fill="#fff">Manoj</text>
+    <text x="66" y="216" font-size="31" font-weight="600" fill="#6CCBFF">Flutter developer</text>
+    <text x="66" y="262" font-size="21" fill="#B5CBDE">Android and iOS apps,</text>
+    <text x="66" y="291" font-size="21" fill="#B5CBDE">built from one Dart codebase.</text>
+  </g>
+
+  <!-- editor -->
+  <rect x="476" y="62" width="444" height="276" rx="14" fill="#0A1826" stroke="#1F4361"/>
+  <g fill="#2B4A66"><circle cx="500" cy="86" r="5.5"/><circle cx="519" cy="86" r="5.5"/><circle cx="538" cy="86" r="5.5"/></g>
+  <text class="mono mu" x="562" y="91" font-size="13">main.dart</text>
+  <rect class="line accent" x="477" y="199" width="442" height="30" opacity=".12"/>
+  <g class="mono">
+    <text x="500" y="136"><tspan class="kw">class</tspan> <tspan class="ty">Manoj</tspan> <tspan class="kw">extends</tspan> <tspan class="ty">StatelessWidget</tspan> {</text>
+    <text x="518" y="164"><tspan class="ty">Widget</tspan> <tspan class="kw">build</tspan>(<tspan class="ty">BuildContext</tspan> context) {</text>
+    <text x="536" y="192"><tspan class="kw">return</tspan> <tspan class="ty">MyNextApp</tspan>(</text>
+    <text class="a" x="554" y="220">color: <tspan class="ty">Colors</tspan>.<tspan fill="#13B9FD">lightBlue</tspan>,</text>
+    <text class="b" x="554" y="220">color: <tspan class="ty">Colors</tspan>.<tspan fill="#2BD9A0">tealAccent</tspan>,</text>
+    <text class="c" x="554" y="220">color: <tspan class="ty">Colors</tspan>.<tspan fill="#FF9F5A">orange</tspan>,</text>
+    <text x="554" y="248">platforms: [<tspan class="st">'Android'</tspan>, <tspan class="st">'iOS'</tspan>],</text>
+    <text x="536" y="276">);</text>
+    <text x="518" y="304">}</text>
+  </g>
+  <g class="toast"><rect x="746" y="292" width="156" height="32" rx="16" fill="#12304A" stroke="#27567C"/><path d="M768 299l-8 11h6l-2 8 9-12h-6z" fill="#FFD28A"/><text class="sans" x="782" y="313" font-size="14" font-weight="600" fill="#E4F0FA">Hot reloaded</text></g>
+
+  <!-- phone -->
+  <rect x="962" y="32" width="176" height="336" rx="31" fill="#050C14" stroke="#3A5F80" stroke-width="2"/>
+  <g clip-path="url(#screen)">
+    <rect x="972" y="42" width="156" height="316" fill="#0F1D2C"/>
+    <rect class="accent" x="972" y="42" width="156" height="92"/>
+    <rect x="988" y="84" width="72" height="11" rx="5.5" fill="#fff"/>
+    <rect x="988" y="104" width="44" height="8" rx="4" fill="#fff" opacity=".65"/>
+    <circle cx="1104" cy="98" r="13" fill="#fff" opacity=".9"/>
+    <g class="t1"><rect x="984" y="148" width="132" height="50" rx="12" fill="#1B3148"/><circle class="accent" cx="1006" cy="173" r="11"/><rect x="1026" y="163" width="62" height="7" rx="3.5" fill="#D6E4F0"/><rect x="1026" y="177" width="42" height="6" rx="3" fill="#6F8AA3"/></g>
+    <g class="t2"><rect x="984" y="206" width="132" height="50" rx="12" fill="#1B3148"/><circle class="accent" cx="1006" cy="231" r="11"/><rect x="1026" y="221" width="50" height="7" rx="3.5" fill="#D6E4F0"/><rect x="1026" y="235" width="70" height="6" rx="3" fill="#6F8AA3"/></g>
+    <g class="t3"><rect x="984" y="264" width="132" height="50" rx="12" fill="#1B3148"/><circle class="accent" cx="1006" cy="289" r="11"/><rect x="1026" y="279" width="68" height="7" rx="3.5" fill="#D6E4F0"/><rect x="1026" y="293" width="36" height="6" rx="3" fill="#6F8AA3"/></g>
+    <rect x="972" y="322" width="156" height="36" fill="#0A1826"/>
+    <g fill="#4A6580"><rect x="996" y="333" width="14" height="10" rx="3"/><rect x="1089" y="333" width="14" height="10" rx="3"/></g>
+    <circle class="accent" cx="1050" cy="324" r="20"/><path d="M1050 316v16M1042 324h16" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <rect x="1026" y="50" width="48" height="13" rx="6.5" fill="#050C14"/>
+</svg>
