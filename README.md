@@ -2,7 +2,9 @@
 
 I build mobile apps in Flutter, from the first screen to the native Kotlin and Swift underneath. I like smooth animation, offline-first apps and real-time features like chat and calls.
 
-## Featured app: KaasuWise
+## Featured apps
+
+### KaasuWise
 
 <a href="https://github.com/Manojofficial471/safe_spend">
   <img src="https://raw.githubusercontent.com/Manojofficial471/safe_spend/main/docs/screenshots.png" width="100%" alt="KaasuWise home, stats, savings jars and credit cards screens">
@@ -11,6 +13,16 @@ I build mobile apps in Flutter, from the first screen to the native Kotlin and S
 A private money tracker that tells you what's safe to spend today. It scans UPI QR codes, tracks bills and credit cards, and keeps all your data on your phone.
 
 **[See the code →](https://github.com/Manojofficial471/safe_spend)**
+
+### Paadal
+
+<a href="https://github.com/Manojofficial471/paadal">
+  <img src="https://raw.githubusercontent.com/Manojofficial471/paadal/main/docs/screenshots.png" width="100%" alt="Paadal home, now playing, liked songs and profile screens">
+</a>
+
+A Spotify companion app whose colours follow the album art. It has synced lyrics, a floating orb menu and a landscape song mode.
+
+**[See the code →](https://github.com/Manojofficial471/paadal)**
 
 ## Skills
 
